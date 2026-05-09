@@ -1,0 +1,147 @@
+[
+  {
+    "course_id": "C101",
+    "course_name": "Cybersecurity Awareness Training",
+    "trainer_name": "John Smith",
+    "department": "IT Security",
+    "training_type": "Employee Onboarding",
+    "target_audience": "New Employees",
+    "course_description": "Introduction to cybersecurity threats, phishing attacks, password safety, and secure workplace practices.",
+    "learning_objectives": [
+      "Identify phishing emails",
+      "Understand password security",
+      "Recognize social engineering attacks"
+    ],
+    "topics_covered": [
+      "Phishing",
+      "Password Management",
+      "Social Engineering",
+      "Device Security"
+    ],
+    "training_format": "Interactive Workshop",
+    "session_duration": "2 Hours",
+    "difficulty_level": "Beginner",
+    "expected_outcomes": [
+      "Employees can identify suspicious emails",
+      "Employees follow password safety guidelines",
+      "Employees understand reporting procedures"
+    ]
+  },
+
+  {
+    "course_id": "C102",
+    "course_name": "Effective Communication Skills",
+    "trainer_name": "Emily Johnson",
+    "department": "Human Resources",
+    "training_type": "Professional Development",
+    "target_audience": "University Graduates",
+    "course_description": "Training on verbal and non-verbal communication, active listening, and effective workplace communication strategies.",
+    "learning_objectives": [
+      "Improve verbal communication skills",
+      "Enhance non-verbal communication awareness",
+      "Develop active listening techniques"
+    ],
+    "topics_covered": [
+      "Verbal Communication",
+      "Non-Verbal Communication",
+      "Active Listening",
+      "Communication in the Workplace"
+    ],
+    "training_format": "In-Person Workshop",
+    "session_duration": "3 Hours",
+    "difficulty_level": "Beginner",
+    "expected_outcomes": [
+      "Employees communicate more effectively with colleagues and clients",
+      "Employees are aware of their non-verbal cues",
+      "Employees practice active listening in conversations"
+    ]
+  },
+
+  {
+    "course_id": "C103",
+    "course_name": "AI Fundamentals",
+    "trainer_name": "Sarah Lee",
+    "department": "Artificial Intelligence",
+    "training_type": "Professional Development",
+    "target_audience": "Beginner to Intermediate students and professionals",
+    "course_description": "Introduction to artificial intelligence concepts, machine learning basics, and ethical considerations in AI development.",
+    "learning_objectives": [
+      "Understand fundamental generative AI concepts",
+      "Construct effective prompts",
+      "Evaluate AI-generated outputs responsibly",
+      "Identify AI use cases in workflows"
+    ],
+    "topics_covered": [
+      "Generative AI",
+      "Prompt Engineering",
+      "AI Ethics",
+      "Conversational AI"
+    ],
+    "training_format": "Online Course",
+    "session_duration": "5 Hours",
+    "difficulty_level": "Beginner",
+    "expected_outcomes": [
+      "Students understand generative AI fundamentals",
+      "Students can create effective prompts",
+      "Students understand responsible AI usage"
+    ]
+  },
+
+  {
+    "course_id": "C104",
+    "course_name": "Cloud Computing Fundamentals",
+    "trainer_name": "Daniel Harris",
+    "department": "Technology",
+    "training_type": "Technical Upskilling",
+    "target_audience": "Software Engineers",
+    "course_description": "Introduction to cloud platforms, deployment models, virtualization, and cloud security concepts.",
+    "learning_objectives": [
+      "Understand cloud computing basics",
+      "Learn deployment models",
+      "Recognize cloud security practices"
+    ],
+    "topics_covered": [
+      "AWS Basics",
+      "Virtualization",
+      "Cloud Security",
+      "Deployment Models"
+    ],
+    "training_format": "Hands-on Lab",
+    "session_duration": "6 Hours",
+    "difficulty_level": "Intermediate",
+    "expected_outcomes": [
+      "Engineers understand cloud workflows",
+      "Teams adopt cloud solutions effectively",
+      "Security awareness improves"
+    ]
+  },
+
+  {
+    "course_id": "C105",
+    "course_name": "Digital Marketing Fundamentals",
+    "trainer_name": "Ethan Young",
+    "department": "Marketing",
+    "training_type": "Marketing Upskilling",
+    "target_audience": "Marketing Executives",
+    "course_description": "Introduction to SEO, social media marketing, paid ads, and content marketing strategies.",
+    "learning_objectives": [
+      "Understand digital marketing basics",
+      "Learn SEO strategies",
+      "Improve campaign planning"
+    ],
+    "topics_covered": [
+      "SEO",
+      "Social Media Marketing",
+      "Paid Advertising",
+      "Content Marketing"
+    ],
+    "training_format": "Hybrid Learning",
+    "session_duration": "4 Hours",
+    "difficulty_level": "Beginner",
+    "expected_outcomes": [
+      "Marketing campaigns improve",
+      "Employees understand digital channels",
+      "Audience engagement increases"
+    ]
+  }
+]
